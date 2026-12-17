@@ -1,0 +1,2 @@
+Bản sửa lại có thời gian chạy với dữ liệu 1 triệu user là: 25265300 nano giây
+Bản chưa chỉnh sửa có thời gian chạy với dữ liệu 1 triệu user là: 4585100 nano giây
