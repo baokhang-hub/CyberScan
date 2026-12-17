@@ -1,2 +1,28 @@
-Bản sửa lại có thời gian chạy với dữ liệu 1 triệu user là: 4524800 nano giây
-Bản chưa chỉnh sửa có thời gian chạy với dữ liệu 1 triệu user là: 4585100 nano giây
+BAO CAO BENCHMARK SecurityScanner
+=================================
+
+Thiet ke phep do trong SecurityScanner.java
+------------------------------------------
+- Dung chung mot bo du lieu co 1.000.000 tai khoan cho ca hai cach quet.
+- Khong sinh ADMIN ngau nhien. ADMIN online dau tien duoc co dinh o index 10.
+- Cach co break dung ngay o index 10; cach doi chung tiep tuc duyet den cuoi mang.
+- Ca hai cach tinh cung so canh bao truoc ADMIN va tra cung vi tri ADMIN; chuong trinh
+  tu kiem tra ket qua khop truoc khi benchmark.
+- Warm-up 10 vong; sau do do 15 vong, moi vong chay 100 lan quet va lay ns/lan.
+  Dao thu tu hai cach quet theo tung vong va so sanh trung vi.
+- Khong in log trong vung do. Checksum duoc dua vao bien volatile de giu ket qua quet.
+
+Ket qua thuc te
+---------------
+Chua co ket qua moi: khong the bien dich/chay benchmark trong moi truong hien tai.
+`java -version` cho thay Java 8. `gradlew.bat run` bao Gradle can JVM 17 tro len,
+nhung build dang dung JVM 8. `javac` khong co tren PATH. Vi vay khong ghi so gia
+vao bao cao.
+
+Sau khi cai dat/chon JDK 17 tro len, chay SecurityScanner.main tu IDE. Ghi lai
+hai trung vi console in ra. So lieu cu (4.524.800 ns va 4.585.100 ns) la do cu,
+khong duoc xem la ket qua cua thiet ke moi vi chua dat ADMIN o index 10 va chua
+dung cach do lap theo lo nay.
+
+Ghi chu: day la benchmark hoc tap. Ket qua tuy JVM, CPU, tai he thong va cau hinh
+may. Muon so sanh co tinh chinh xac cao hon nen su dung JMH.
