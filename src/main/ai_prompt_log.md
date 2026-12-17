@@ -69,3 +69,4 @@ public class SecurityScanner {
 đây là code của tôi dùng để làm bài bạn có thể sinh ra cho mình 1 triệu user để mình cho vào test được không
 
 //kỹ thuật Guard Clause (Mệnh đề bảo vệ) là gì trong java
+Ai trả lời: Guard Clause (Mệnh đề bảo vệ) là kỹ thuật viết code bằng cách kiểm tra sớm các điều kiện không hợp lệ, trường hợp biên hoặc điều kiện loại trừ ngay ở đầu hàm / đầu vòng lặp và thoát sớm (return, continue, throw) — thay vì nhét toàn bộ luồng xử lý chính vào bên trong nhiều tầng if - else lồng nhau (thường gọi là Arrow Code / Nested If).
